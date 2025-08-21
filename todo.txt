@@ -1,0 +1,4 @@
+try adding session reuse / switch to headless/headfull
+template request (basic http, playwright) with default headers
+try headfull to get through cloudflare
+try adding usage of vpn/proxy via playwright
